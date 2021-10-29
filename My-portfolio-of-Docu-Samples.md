@@ -11,4 +11,4 @@ Here is my documentation
 
 ![This is cat logo](https://github.com/VeraWriter/User-assistance/blob/main/image1.jpg)
 
-[Vera](Mail to: veronikapisarevva@gmail.com)
+[Vera](mailto:veronikapisarevva@gmail.com)
